@@ -40,12 +40,7 @@ Interactive filters allow users to explore performance by opponent and match loc
 
 # ⚽ Tactical Analysis: Goals vs Opponent
 
-*(Insert tactical analysis screenshot here)*
-
-```
-Add Image:
-/images/goals_vs_opponent.png
-```
+![Dashboard](p5.png)
 
 Description:
 
@@ -53,18 +48,61 @@ This visualization highlights which teams conceded the most goals against Real M
 
 ---
 
-
 # 💾 Dataset
-"Before Cleaning"
-![DataSetMain](SP1.csv)
---------------------------
-"After Cleaning"
-![DataSet "AwayMatches"](awayR.csv)
-![DataSetMain](homeR.csv)
 
-# 📑 Dataset Information
+The project uses cleaned match statistics datasets for **Real Madrid 2025/2026 season analysis**.
 
-The analysis was performed using a multi-source dataset containing match-day statistics for the **2025/2026 season**.
+## 📂 Available Data Files
+
+### Main Dataset
+
+Contains the original match statistics before filtering.
+
+Download file:
+[SP1.csv](SP1.csv)
+
+---
+
+### Away Matches Dataset
+
+Filtered dataset containing **matches where Real Madrid played away**.
+
+Download file:
+[awayR.csv](awayR.csv)
+
+---
+
+### Home Matches Dataset
+
+Filtered dataset containing **matches where Real Madrid played at home**.
+
+Download file:
+[homeR.csv](homeR.csv)
+
+---
+
+## 📊 Dataset Description
+
+The datasets include match-level statistics such as:
+
+* Home Team
+* Away Team
+* Full Time Goals
+* Half Time Goals
+* Shots
+* Shots on Target
+* Corners
+* Fouls
+* Yellow Cards
+* Red Cards
+* Match Location (Home / Away)
+
+These datasets were used to analyze:
+
+* Goal scoring performance
+* Shot efficiency
+* Opponent vulnerability
+* Disciplinary statistics
 
 ## Data Sources
 
@@ -169,11 +207,8 @@ Several improvements can enhance the analytical depth and usability of the dashb
 # 👨‍💻 Author
 
 **Moaz Asharf**  
-Web Designer & Data Visualization Enthusiast
+Data Visualization Enthusiast
 
-Email: moaazasm84@gmail.com
-
----
 
 # ⭐ Project Goal
 
