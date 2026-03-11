@@ -19,7 +19,6 @@ The dashboard focuses on:
 
 # 🖥 Final Interactive Dashboard
 
-*(Insert dashboard screenshot here)*
 
 
 ![Dashboard](p1.png)
