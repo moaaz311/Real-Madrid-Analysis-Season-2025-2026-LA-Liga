@@ -1,0 +1,15 @@
+﻿Division,Date,Time,Home Team,Away Team,Full Time Home Goals,Full-time Away goals,Full Time Result,Half Time Home Goals,Half Time Result,Home Shots,Home Shots On Target,Home Fouls,Home Corners,Home Yellow Cards,Home Red Cards
+SP1,19/08/2025,8:00:00 PM,Real Madrid,Osasuna,1,0,win,0,D,18,5,10,7,1,0
+SP1,30/08/2025,8:30:00 PM,Real Madrid,Mallorca,2,1,win,2,H,17,7,12,4,2,0
+SP1,20/09/2025,3:15:00 PM,Real Madrid,Espanol,2,0,win,1,H,16,5,10,5,2,0
+SP1,4/10/2025,8:00:00 PM,Real Madrid,Villarreal,3,1,win,0,D,26,7,9,4,2,0
+SP1,26/10/2025,3:15:00 PM,Real Madrid,Barcelona,2,1,win,2,H,23,10,12,12,5,1
+SP1,1/11/2025,8:00:00 PM,Real Madrid,Valencia,4,0,win,3,H,21,11,14,7,1,0
+SP1,7/12/2025,8:00:00 PM,Real Madrid,Celta,0,2,loss,0,D,23,7,6,8,6,3
+SP1,20/12/2025,8:00:00 PM,Real Madrid,Sevilla,2,0,win,1,H,18,8,13,6,2,0
+SP1,4/1/2026,3:15:00 PM,Real Madrid,Betis,5,1,win,1,H,19,9,10,5,1,0
+SP1,17/01/2026,1:00:00 PM,Real Madrid,Levante,2,0,win,0,D,26,11,12,8,2,0
+SP1,1/2/2026,1:00:00 PM,Real Madrid,Vallecano,2,1,win,1,H,16,6,6,9,2,0
+SP1,14/02/2026,8:00:00 PM,Real Madrid,Sociedad,4,1,win,3,H,11,5,10,4,1,0
+SP1,2/3/2026,8:00:00 PM,Real Madrid,Getafe,0,1,loss,0,A,18,7,11,10,4,1
+,,,,,29,,,14,,,,,,,
